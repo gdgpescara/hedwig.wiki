@@ -1,0 +1,1 @@
+This Business and Functional analysis has been conducted using the [BABOK framework](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/).
