@@ -1,7 +1,5 @@
 # [Home](https://github.com/gdgpescara/hedwig/wiki)
 
-***
-
 # [Business and Functional analysis](https://github.com/gdgpescara/hedwig/wiki/Business-and-Functional-analysis)
 * [Stakeholders](https://github.com/gdgpescara/hedwig/wiki/Stakeholders)
 * [Requirements](https://github.com/gdgpescara/hedwig/wiki/Requirements)
