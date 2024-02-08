@@ -78,11 +78,11 @@ Level: MUST
 
 Sub-functionalities:
 
-* **F06.B**: The application will be SEO friendly (_**SHOULD**_);
-* **F06.C**: The application will be completely accessible (no a11y vulnerabilities) (_**MUST**_);
-* **F06.D**: The application will support multi languages (_**SHOULD**_);
-* **F06.E**: The application will have a robust UX design (_**RECOMMENDED**_);
-* **F06.F**: The application will be responsive (_**MUST**_).
+* **F06.A**: The application will be SEO friendly (_**SHOULD**_);
+* **F06.B**: The application will be completely accessible (no a11y vulnerabilities) (_**MUST**_);
+* **F06.C**: The application will support multi languages (_**SHOULD**_);
+* **F06.D**: The application will have a robust UX design (_**RECOMMENDED**_);
+* **F06.E**: The application will be responsive (_**MUST**_).
 
 ### F07: The application will have a blog
 
