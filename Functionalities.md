@@ -9,6 +9,7 @@ Sub-functionalities:
 * **F01.B**: A script will set the first Organizer when the application is going to be installed for the first time (_**RECOMMENDED**_);
 * **F01.C**: The application will allow the Organizers to add changes to the contents until they get approved (_**MUST**_);
 * **F01.D**: The application will trigger a build pipeline when the changes to the contents get approved (_**MUST**_).
+* **F01.E**: The application will allow the Organizers to promote a registered user to Organizer role (_**SHOULD**_).
 
 ### F02: The BackOffice will allow to provide general informations
 
