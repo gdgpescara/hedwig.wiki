@@ -4,3 +4,5 @@
 * [Stakeholders](https://github.com/gdgpescara/hedwig/wiki/Stakeholders)
 * [Requirements](https://github.com/gdgpescara/hedwig/wiki/Requirements)
 * [Functionalities](https://github.com/gdgpescara/hedwig/wiki/Functionalities)
+
+# [User Personas](https://github.com/gdgpescara/hedwig/wiki/User-Personas)
