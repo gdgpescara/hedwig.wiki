@@ -6,3 +6,4 @@
 * [Functionalities](https://github.com/gdgpescara/hedwig/wiki/Functionalities)
 
 # [User Personas](https://github.com/gdgpescara/hedwig/wiki/User-Personas)
+* [Luca Romano - Devfest Organizer](https://github.com/gdgpescara/hedwig/wiki/Luca-Romano)
