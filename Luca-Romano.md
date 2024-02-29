@@ -10,8 +10,6 @@ Luca impersonates the [Devfest Organizer](https://github.com/gdgpescara/hedwig/w
 
 **Status**: Married
 
-***
-
 ## Identifiers
 * Success of the conference in terms of attendance and sponsorships.
 * Positive feedback from attendees and sponsors.
@@ -36,8 +34,6 @@ Luca impersonates the [Devfest Organizer](https://github.com/gdgpescara/hedwig/w
 * Limited time for content management due to various responsibilities.
 * Difficulty in finding quick and effective ways to customize the web application.
 * Balancing the need for detailed information with a user-friendly experience.
-
-***
 
 ## Statement
 _"I believe in creating an unforgettable experience for conference attendees. My goal is to make information easily accessible, ensure effective communication, and provide a platform that attracts both attendees and sponsors."_
