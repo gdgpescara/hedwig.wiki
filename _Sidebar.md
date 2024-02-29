@@ -8,3 +8,4 @@
 # [User Personas](https://github.com/gdgpescara/hedwig/wiki/User-Personas)
 * [Luca Romano - Devfest Organizer](https://github.com/gdgpescara/hedwig/wiki/Luca-Romano)
 * [Giulia Moretti - Attendee](https://github.com/gdgpescara/hedwig/wiki/Giulia-Moretti)
+* [Francesca Martini - Attendee](https://github.com/gdgpescara/hedwig/wiki/Francesca-Martini)
