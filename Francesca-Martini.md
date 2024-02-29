@@ -1,4 +1,4 @@
-Francesca impersonates the [Devfest Attendee](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#attendee) stakeholder.
+Francesca impersonates the [Attendee](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#attendee) stakeholder.
 
 ![UP-FrancescaMartini](https://github.com/gdgpescara/hedwig/assets/11695605/a3815fcb-f1b6-4048-8526-84f8c0d7fee2)
 
