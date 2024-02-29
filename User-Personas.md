@@ -4,3 +4,4 @@ The User Personas have been created using a custom template on [Figma](https://w
 * [Giulia Moretti - Attendee](https://github.com/gdgpescara/hedwig/wiki/Giulia-Moretti)
 * [Francesca Martini - Attendee](https://github.com/gdgpescara/hedwig/wiki/Francesca-Martini)
 * [Ugo Scafetta - Sponsor](https://github.com/gdgpescara/hedwig/wiki/Ugo-Scafetta)
+* [Giovanni Bianchi - Speaker](https://github.com/gdgpescara/hedwig/wiki/Giovanni-Bianchi)
