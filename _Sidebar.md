@@ -10,3 +10,4 @@
 * [Giulia Moretti - Attendee](https://github.com/gdgpescara/hedwig/wiki/Giulia-Moretti)
 * [Francesca Martini - Attendee](https://github.com/gdgpescara/hedwig/wiki/Francesca-Martini)
 * [Ugo Scafetta - Sponsor](https://github.com/gdgpescara/hedwig/wiki/Ugo-Scafetta)
+* [Giovanni Bianchi - Speaker](https://github.com/gdgpescara/hedwig/wiki/Giovanni-Bianchi)
