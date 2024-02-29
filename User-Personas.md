@@ -2,3 +2,4 @@ The User Personas have been created using a custom template on [Figma](https://w
 
 * [Luca Romano - Devfest Organizer](https://github.com/gdgpescara/hedwig/wiki/Luca-Romano)
 * [Giulia Moretti - Attendee](https://github.com/gdgpescara/hedwig/wiki/Giulia-Moretti)
+* [Francesca Martini - Attendee](https://github.com/gdgpescara/hedwig/wiki/Francesca-Martini)
