@@ -1,4 +1,4 @@
-Giulia impersonates the [Devfest Attendee](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#attendee) stakeholder.
+Giulia impersonates the [Attendee](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#attendee) stakeholder.
 
 ![UP-GiuliaMoretti](https://github.com/gdgpescara/hedwig/assets/11695605/14fc4895-0209-4507-93ed-efc9fdb24e73)
 
