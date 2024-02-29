@@ -3,9 +3,13 @@ Luca impersonates the [Devfest Organizer](https://github.com/gdgpescara/hedwig/w
 ![UP-LucaRomano](https://github.com/gdgpescara/hedwig/assets/11695605/6d723a03-1e64-4789-8333-5bec3c0a1c93)
 
 **Name**: Luca Romano
+
 **Age**: 40
+
 **Location**: Pescara, Italy
+
 **Status**: Married
+
 
 ## Identifiers
 * Success of the conference in terms of attendance and sponsorships.
