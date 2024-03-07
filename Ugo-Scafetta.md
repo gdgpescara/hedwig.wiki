@@ -1,6 +1,6 @@
 Ugo impersonates the [Sponsor](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#sponsor) stakeholder.
 
-![UP-UgoScafetta](https://github.com/gdgpescara/hedwig/assets/11695605/8d854897-0866-4379-bd29-3d90d3af304f)
+![UP-UgoScafetta](https://github.com/gdgpescara/hedwig/assets/11695605/11674e73-0843-4ddc-8dd7-009fa5c45e14)
 
 **Name**: Ugo Scafetta
 
