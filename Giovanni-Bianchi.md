@@ -1,6 +1,6 @@
 Giovanni impersonates the [Speaker](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#speaker) stakeholder.
 
-![UP-GiovanniBianchi](https://github.com/gdgpescara/hedwig/assets/11695605/b0312725-5bcd-4925-8e42-bd9d2a548418)
+![UP-GiovanniBianchi](https://github.com/gdgpescara/hedwig/assets/11695605/2ca8c316-32c0-47af-8f6e-6cf073f2f5c4)
 
 **Name**: Giovanni Bianchi
 
