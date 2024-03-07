@@ -1,6 +1,6 @@
 Luca impersonates the [Devfest Organizer](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#devfest-organizer) stakeholder.
 
-![UP-LucaRomano](https://github.com/gdgpescara/hedwig/assets/11695605/6d723a03-1e64-4789-8333-5bec3c0a1c93)
+![UP-LucaRomano](https://github.com/gdgpescara/hedwig/assets/11695605/01bb91e2-05e0-4262-97e3-38ddd3595b49)
 
 **Name**: Luca Romano
 
