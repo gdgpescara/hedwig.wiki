@@ -1,6 +1,6 @@
 Giulia impersonates the [Attendee](https://github.com/gdgpescara/hedwig/wiki/Stakeholders#attendee) stakeholder.
 
-![UP-GiuliaMoretti](https://github.com/gdgpescara/hedwig/assets/11695605/14fc4895-0209-4507-93ed-efc9fdb24e73)
+![UP-GiuliaMoretti](https://github.com/gdgpescara/hedwig/assets/11695605/694aa2f3-afd4-4e9d-8eca-2c89f351e274)
 
 **Name**: Giulia Moretti
 
