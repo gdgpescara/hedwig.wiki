@@ -1,4 +1,4 @@
-[Firebase Functions](https://firebase.google.com/docs/functions) are used to handle events in a serverless way and to expose informations via a Rest API. 
+[Firebase Functions](https://firebase.google.com/docs/functions) are used to handle events in a serverless way and to prevent Vendor Lock-in, implementing a Rest API that exposes the Firebase's services we use.
 
 # Why we use Firebase Functions
 The whole project is based on Firebase. We use [Firestore](https://firebase.google.com/docs/firestore) to store informations about the website's page, about the conference's sessions, about the speakers, etc. We use [Firebase Auth](https://firebase.google.com/docs/auth) to allow users to login using their Google or Apple or Facebook (and other providers) account. There are events that can happen, that can lead to some operations that must be done. For example, upon a new user's registration, we need to create a document in Firestore, so we can keep informations on that user and organize them in a [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679) compliant way. This will allow us to easily delete datas when a user requests so.
