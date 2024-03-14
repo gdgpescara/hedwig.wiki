@@ -1,0 +1,1 @@
+This section describes how the project is structured.
