@@ -9,5 +9,29 @@ An other important reason why we use Firebase Functions is to encapsulate Busine
 For these Use Cases, we want to expose an API, instead of directly depending onto Firebase implementations: the API layer will prevent the vendor lock-in and allow whoever to easily adapt the software to different Platforms.
 
 # Project structure
+Inside of the project, you'll see the following structure:
+
+```
+/
+├── functions/
+│   └── src/
+│   │   └── api/
+│   │   │   └── auth/
+│   │   │   │   └── on-create.ts
+│   │   │   └── http/
+│   │   │   │   └── api.ts
+│   │   └── model/
+│   │   │   └── user.ts
+│   │   └── service/
+│   │   │   └── on-user-creation.ts
+│   │   └── index.ts
+│   └── test/
+│   │   └── index.test.ts
+│   └── package.json
+│   └── pnpm-lock.yaml
+│   └── tsconfig.json
+└── .firebaserc
+└── firebase.json
+```
 
 # Libraries used
