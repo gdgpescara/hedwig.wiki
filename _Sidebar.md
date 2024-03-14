@@ -13,3 +13,4 @@
 * [Giovanni Bianchi - Speaker](https://github.com/gdgpescara/hedwig/wiki/Giovanni-Bianchi)
 
 # [Technical Documentation](https://github.com/gdgpescara/hedwig/wiki/Technical-Documentation)
+* [Firebase Functions](https://github.com/gdgpescara/hedwig/wiki/Firebase-Functions)
