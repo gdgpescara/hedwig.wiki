@@ -43,11 +43,14 @@ Inside of the project, you will see a structure similar to the following one:
 `functions/package.json` contains scripts and dependencies used by the Functions. You will have to perform commands such as `pnpm i whatever --save` from the `functions` directory, because the Functions' dependencies must be saved in this `package.json`.
 
 The Functions' source code is placed in `functions/src`. In this directory, you will use:
-* the `api` directory to export the Firebase Functions. Every Function will be exported from inside a sub-directory that represent the trigger that will be used. For example, you will put the `on-create.ts` file in the `api/auth` directory to export a function that will be triggered upon the creation of a new user in Firebase Auth. The source code in this section will export anything needed by the specific export of the single Function, and will call the business logic that will be placed in the `service` directory. There will be only one Function for the Rest API, and it is the one exported in `api/http/api.ts`. To add new Rest mappings you will need to edit this file;
+* the `api` directory to export the Firebase Functions. Every Function will be exported from inside a sub-directory that represent the trigger that will be used. For example, you will put the `on-create.ts` file in the `api/auth` directory to export a function that will be triggered upon the creation of a new user in Firebase Auth. The source code in this section will export anything needed by the specific export of the single Function, and will call the business logic that will be placed in the `service` directory. There will be only one Function for the Rest API, and it is the one exported in `api/http/api.ts`. To add new endpoints you will need to edit this file;
 * the `model` directory for all the models needed by the Functions;
 * the `service` directory for the Business Logic. This is where you can put middleware or any business logic that maps a specific use case;
 * the `index.ts` file contains the exports that will be used by the deploy script. When you add a new Function, please, import it in this file and be sure to add it to the exports.
 
-Functions must be tested, using the [official guidelines](https://firebase.google.com/docs/functions/unit-testing). Please, add a Function unit test for each Function you will add. Use the offline testing mode: even if it is not the recommended one, it is easier to test them offline when a PR is being automatically checked.
+Functions must be tested using the [official guidelines](https://firebase.google.com/docs/functions/unit-testing). Please, add a Function unit test for each Function you will add. Use the offline testing mode: even if it is not the recommended one, it is easier to test them offline when a PR is being automatically checked.
 
-## Libraries & Frameworks
+## General guidelines
+Always use the Firebase v9+ [modular API](https://firebase.google.com/docs/web/modular-upgrade) and only create [gen2](https://firebase.google.com/docs/firestore/extend-with-functions-2nd-gen) Functions.
+
+We use [Fastify](https://fastify.dev/) for the Rest API. Please, when editing `api/http/api.ts`, be sure to use Fastify's best practices and use the framework to map new endpoints. Feel free to add any Fastify's plugin if you need to implement checks or any other functionality.
