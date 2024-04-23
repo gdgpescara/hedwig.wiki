@@ -18,7 +18,13 @@ Level: **MUST**
 Sub-functionalities:
 
 * **F02.A**: The application will allow the Organizers to provide contents for a page in markdown format (_**MUST**_);
-* **F02.B**: The application will allow the Organizers to provide informations about the team (_**MUST**_);
+<details>
+ <summary>**F02.B**: The application will allow the Organizers to provide informations about the team (_**MUST**_);</summary>
+ * [BO16](https://github.com/gdgpescara/hedwig/issues/181)
+ * [BO17](https://github.com/gdgpescara/hedwig/issues/182)
+ * [BO18](https://github.com/gdgpescara/hedwig/issues/183)
+ * [BO19](https://github.com/gdgpescara/hedwig/issues/184)
+</details>
 * **F02.C**: The application will allow the Organizers to provide informations about the venue (_**MUST**_);
 * **F02.D**: The application will allow the Organizers to provide informations about the sponsors (_**MUST**_);
 * **F02.E**: The application will allow the Organizers to provide general informations that will be linked in the footer (_**MUST**_);
