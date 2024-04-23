@@ -19,7 +19,7 @@ Sub-functionalities:
  <summary><strong>F01.D</strong>: The application will trigger a build pipeline when the changes to the contents get approved (<strong><i>MUST</i></strong>); </summary>
 
 * [INFRA09](https://github.com/gdgpescara/hedwig/issues/118)
-
+</details>
 * **F01.E**: The application will allow the Organizers to promote a registered user to Organizer role (_**SHOULD**_).
 
 ### F02: The BackOffice will allow to provide general informations
