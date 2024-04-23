@@ -5,7 +5,14 @@ Description: The Organizers will use the BackOffice to modify the application's 
 
 Sub-functionalities:
 
-* **F01.A**: The application will allow only the Organizers to login to the BackOffice (_**MUST**_);
+<details>
+ <summary><strong>F01.A</strong>: The application will allow only the Organizers to login to the BackOffice (<strong><i>MUST</i></strong>); </summary>
+ 
+* [USER01](https://github.com/gdgpescara/hedwig/issues/115)
+* [INFRA07](https://github.com/gdgpescara/hedwig/issues/116)
+* [INFRA08](https://github.com/gdgpescara/hedwig/issues/117)
+</details>
+
 * **F01.B**: A script will set the first Organizer when the application is going to be installed for the first time (_**RECOMMENDED**_);
 * **F01.C**: The application will allow the Organizers to add changes to the contents until they get approved (_**MUST**_);
 * **F01.D**: The application will trigger a build pipeline when the changes to the contents get approved (_**MUST**_).
@@ -24,14 +31,6 @@ Sub-functionalities:
 * **F02.F**: The application will allow the Organizers to provide informations on how to reserve a ticket (_**MUST**_);
 * **F02.G**: The application will allow the Organizers to provide a routing configuration (_**MUST**_);
 * **F02.H**: The application will allow the Organizers to provide a general customization of the UI theme (_**OPTIONAL**_).
-
-<details>
- <summary><strong>F02.A</strong>: The application will allow the Organizers to provide contents for a page in markdown format (<strong><i>MUST</i></strong>); </summary>
- 
-* [USER01](https://github.com/gdgpescara/hedwig/issues/115)
-* [INFRA07](https://github.com/gdgpescara/hedwig/issues/116)
-* [INFRA08](https://github.com/gdgpescara/hedwig/issues/117)
-</details>
 
 <details>
  <summary><strong>F02.B</strong>: The application will allow the Organizers to provide informations about the team (<strong><i>MUST</i></strong>);</summary>
