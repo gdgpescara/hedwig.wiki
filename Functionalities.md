@@ -110,6 +110,8 @@ Sub-functionalities:
 * [INFRA11](https://github.com/gdgpescara/hedwig/issues/120)
 * [INFRA13](https://github.com/gdgpescara/hedwig/issues/122)
 
+</details>
+
 <details>
  <summary><strong>F06.B</strong>: The application will be completely accessible (no a11y vulnerabilities) (<strong><i>MUST</i></strong>); </summary>
 
