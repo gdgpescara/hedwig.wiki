@@ -26,11 +26,12 @@ Sub-functionalities:
 * **F02.H**: The application will allow the Organizers to provide a general customization of the UI theme (_**OPTIONAL**_).
 
 <details>
- <summary>**F02.B**: The application will allow the Organizers to provide informations about the team (_**MUST**_);</summary>
- * [BO16](https://github.com/gdgpescara/hedwig/issues/181)
- * [BO17](https://github.com/gdgpescara/hedwig/issues/182)
- * [BO18](https://github.com/gdgpescara/hedwig/issues/183)
- * [BO19](https://github.com/gdgpescara/hedwig/issues/184)
+ <summary><strong>F02.B</strong>: The application will allow the Organizers to provide informations about the team (MUST);</summary>
+ 
+* [BO16](https://github.com/gdgpescara/hedwig/issues/181)
+* [BO17](https://github.com/gdgpescara/hedwig/issues/182)
+* [BO18](https://github.com/gdgpescara/hedwig/issues/183)
+* [BO19](https://github.com/gdgpescara/hedwig/issues/184)
 </details>
 
 ### F03: The application will provide general informations about the conference
