@@ -105,8 +105,9 @@ Level: MUST
 Sub-functionalities:
 
 <details>
- <summary><strong>F06.A</strong>: he application will be SEO friendly (<strong><i>SHOULD</i></strong>); </summary>
-* [INFRA10](https://github.com/gdgpescara/hedwig/issues/119) 
+ <summary><strong>F06.A</strong>: The application will be SEO friendly (<strong><i>SHOULD</i></strong>); </summary>
+
+* [INFRA10](https://github.com/gdgpescara/hedwig/issues/119)
 * [INFRA11](https://github.com/gdgpescara/hedwig/issues/120)
 * [INFRA13](https://github.com/gdgpescara/hedwig/issues/122)
 
