@@ -26,7 +26,7 @@ Sub-functionalities:
 * **F02.H**: The application will allow the Organizers to provide a general customization of the UI theme (_**OPTIONAL**_).
 
 <details>
- <summary><strong>F02.B</strong>: The application will allow the Organizers to provide informations about the team (MUST);</summary>
+ <summary><strong>F02.B</strong>: The application will allow the Organizers to provide informations about the team (<strong><i>MUST</i></strong>);</summary>
  
 * [BO16](https://github.com/gdgpescara/hedwig/issues/181)
 * [BO17](https://github.com/gdgpescara/hedwig/issues/182)
