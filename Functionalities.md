@@ -28,9 +28,9 @@ Sub-functionalities:
 <details>
  <summary><strong>F02.A</strong>: The application will allow the Organizers to provide contents for a page in markdown format (<strong><i>MUST</i></strong>); </summary>
  
-* https://github.com/gdgpescara/hedwig/issues/115
-* https://github.com/gdgpescara/hedwig/issues/116
-* https://github.com/gdgpescara/hedwig/issues/117
+* [USER01](https://github.com/gdgpescara/hedwig/issues/115)
+* [INFRA07](https://github.com/gdgpescara/hedwig/issues/116)
+* [INFRA08](https://github.com/gdgpescara/hedwig/issues/117)
 </details>
 
 <details>
