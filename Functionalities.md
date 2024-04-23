@@ -83,7 +83,13 @@ Level: **SHOULD**
 
 Sub-functionalities:
 
-* **F05.A**: The application will allow a user to register with an email, or a Google, Facebook, X, Apple account (_**SHOULD**_);
+<details>
+ <summary><strong>F05.A</strong>: The application will allow a user to register with an email, or a Google, Facebook, X, Apple account  (<strong><i>SHOULD</i></strong>); </summary>
+
+* [INFRA08](https://github.com/gdgpescara/hedwig/issues/117)
+* [USER03](https://github.com/gdgpescara/hedwig/issues/128)
+</details>
+
 * **F05.B**: The application will allow a user to request the deletion of the account (_**MUST**_);
 * **F05.C**: The application will allow a registered user to mark a session as preferred (_**SHOULD**_);
 * **F05.D**: The application will allow a registered user to display the list of preferred sessions (_**SHOULD**_);
@@ -98,8 +104,18 @@ Level: MUST
 
 Sub-functionalities:
 
-* **F06.A**: The application will be SEO friendly (_**SHOULD**_);
-* **F06.B**: The application will be completely accessible (no a11y vulnerabilities) (_**MUST**_);
+<details>
+ <summary><strong>F06.A</strong>: he application will be SEO friendly (<strong><i>SHOULD</i></strong>); </summary>
+* [INFRA10](https://github.com/gdgpescara/hedwig/issues/119) 
+* [INFRA11](https://github.com/gdgpescara/hedwig/issues/120)
+* [INFRA13](https://github.com/gdgpescara/hedwig/issues/122)
+
+<details>
+ <summary><strong>F06.B</strong>: The application will be completely accessible (no a11y vulnerabilities) (<strong><i>MUST</i></strong>); </summary>
+
+* [INFRA12](https://github.com/gdgpescara/hedwig/issues/121)
+</details>
+* **F06.B**: T(_**MUST**_);
 * **F06.C**: The application will support multi languages (_**SHOULD**_);
 * **F06.D**: The application will have a robust UX design (_**RECOMMENDED**_);
 * **F06.E**: The application will be responsive (_**MUST**_).
