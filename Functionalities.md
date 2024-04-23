@@ -115,7 +115,7 @@ Sub-functionalities:
 
 * [INFRA12](https://github.com/gdgpescara/hedwig/issues/121)
 </details>
-* **F06.B**: T(_**MUST**_);
+
 * **F06.C**: The application will support multi languages (_**SHOULD**_);
 * **F06.D**: The application will have a robust UX design (_**RECOMMENDED**_);
 * **F06.E**: The application will be responsive (_**MUST**_).
