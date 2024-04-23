@@ -17,13 +17,21 @@ Level: **MUST**
 
 Sub-functionalities:
 
-* **F02.A**: The application will allow the Organizers to provide contents for a page in markdown format (_**MUST**_);
+
 * **F02.C**: The application will allow the Organizers to provide informations about the venue (_**MUST**_);
 * **F02.D**: The application will allow the Organizers to provide informations about the sponsors (_**MUST**_);
 * **F02.E**: The application will allow the Organizers to provide general informations that will be linked in the footer (_**MUST**_);
 * **F02.F**: The application will allow the Organizers to provide informations on how to reserve a ticket (_**MUST**_);
 * **F02.G**: The application will allow the Organizers to provide a routing configuration (_**MUST**_);
 * **F02.H**: The application will allow the Organizers to provide a general customization of the UI theme (_**OPTIONAL**_).
+
+<details>
+ <summary><strong>F02.A</strong>: The application will allow the Organizers to provide contents for a page in markdown format (<strong><i>MUST</i></strong>); </summary>
+ 
+* https://github.com/gdgpescara/hedwig/issues/115
+* https://github.com/gdgpescara/hedwig/issues/116
+* https://github.com/gdgpescara/hedwig/issues/117
+</details>
 
 <details>
  <summary><strong>F02.B</strong>: The application will allow the Organizers to provide informations about the team (<strong><i>MUST</i></strong>);</summary>
