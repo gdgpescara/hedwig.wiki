@@ -15,11 +15,7 @@ Sub-functionalities:
 
 * **F01.B**: A script will set the first Organizer when the application is going to be installed for the first time (_**RECOMMENDED**_);
 * **F01.C**: The application will allow the Organizers to add changes to the contents until they get approved (_**MUST**_);
-<details>
- <summary><strong>F01.D</strong>: The application will trigger a build pipeline when the changes to the contents get approved (<strong><i>MUST</i></strong>); </summary>
-
-* [INFRA09](https://github.com/gdgpescara/hedwig/issues/118)
-</details>
+* **F01.D**: The application will trigger a build pipeline when the changes to the contents get approved (_**MUST**_).
 * **F01.E**: The application will allow the Organizers to promote a registered user to Organizer role (_**SHOULD**_).
 
 ### F02: The BackOffice will allow to provide general informations
@@ -83,13 +79,7 @@ Level: **SHOULD**
 
 Sub-functionalities:
 
-<details>
- <summary><strong>F05.A</strong>: The application will allow a user to register with an email, or a Google, Facebook, X, Apple account  (<strong><i>SHOULD</i></strong>); </summary>
-
-* [INFRA08](https://github.com/gdgpescara/hedwig/issues/117)
-* [USER03](https://github.com/gdgpescara/hedwig/issues/128)
-</details>
-
+* **F05.A**: The application will allow a user to register with an email, or a Google, Facebook, X, Apple account (_**SHOULD**_);
 * **F05.B**: The application will allow a user to request the deletion of the account (_**MUST**_);
 * **F05.C**: The application will allow a registered user to mark a session as preferred (_**SHOULD**_);
 * **F05.D**: The application will allow a registered user to display the list of preferred sessions (_**SHOULD**_);
@@ -104,21 +94,8 @@ Level: MUST
 
 Sub-functionalities:
 
-<details>
- <summary><strong>F06.A</strong>: The application will be SEO friendly (<strong><i>SHOULD</i></strong>); </summary>
-
-* [INFRA10](https://github.com/gdgpescara/hedwig/issues/119)
-* [INFRA11](https://github.com/gdgpescara/hedwig/issues/120)
-* [INFRA13](https://github.com/gdgpescara/hedwig/issues/122)
-
-</details>
-
-<details>
- <summary><strong>F06.B</strong>: The application will be completely accessible (no a11y vulnerabilities) (<strong><i>MUST</i></strong>); </summary>
-
-* [INFRA12](https://github.com/gdgpescara/hedwig/issues/121)
-</details>
-
+* **F06.A**: The application will be SEO friendly (_**SHOULD**_);
+* **F06.B**: The application will be completely accessible (no a11y vulnerabilities) (_**MUST**_);
 * **F06.C**: The application will support multi languages (_**SHOULD**_);
 * **F06.D**: The application will have a robust UX design (_**RECOMMENDED**_);
 * **F06.E**: The application will be responsive (_**MUST**_).
